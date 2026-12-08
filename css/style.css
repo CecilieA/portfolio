@@ -266,6 +266,65 @@ footer p {
     line-height: 1.5;
 }
 
+/* KONTAKTKNAPPER */
+
+/*Placering af knapperne*/
+.kontakt-knapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.kontakt-knap {
+    display: block;
+    width: 75%;
+    max-width: 300px;
+    background-color: #B2947E;
+    color: #FFFFFF;
+    text-align: center;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.kontakt-knap:hover {
+    background-color: #967762;
+    color: #FFFFFF;
+}
+
+/* DESKTOP NAVIGATION */
+
+.desktop-menu {
+    display: none;
+}
+
+.desktop-menu a {
+    color: #49392E;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.desktop-menu a:hover {
+    text-decoration: underline;
+}
+
+/* DESKTOP VERSION */
+
+@media (min-width: 768px) {
+
+    .burgermenu {
+        display: none;
+    }
+
+    .desktop-menu {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+    }
+
+}
+
 /* MOBILVERSION */
 
 @media (max-width: 767px) {
