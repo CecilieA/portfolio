@@ -2,41 +2,90 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Forside</title>
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
 </head>
 <body>
-<!-- Navigation og Header -->
-<header>
-<a href="index.html">
-    <img src="img/secondary-logo-1.png" alt="Cecilie Andreasen" id="logo">
-</a>
+<header class="container-fluid d-flex justify-content-between align-items-center p-3">
 
+    <a href="index.html">
+        <img src="img/secondary-logo-1.png" alt="Cecilie Andreasen logo" id="logo">
+    </a>
 
-    <button id="burger" aria-label="Åbn menu"
-    aria-expanded="false" aria-controls="menu">
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-     </button>
+        <details class="burgermenu">
 
-    <nav id="menu">
-    <h2>Menu</h2>
+            <summary aria-label="Åbn eller luk menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </summary>
 
-    <a href="index.html">Forside</a>
-    <a href="projekter.html">Projekter</a>
-    <a href="Designproces">Designproces</a>
-    <a href="kontaktinformation.html">Kontaktinformation</a>
+            <nav class="position-absolute rounded p-3 shadow-sm">
 
-    </nav>
+                <h2 class="text-center">Menu</h2>
+
+                <div class="d-flex flex-column gap-2">
+
+                    <a href="index.html">Forside</a>
+
+                    <a href="kontaktinformation.html">Kontaktinformation</a>
+
+                    <a href="projekter.html">Projekter</a>
+
+                    <a href="designproces.html">Designproces</a>
+
+                </div>
+
+            </nav>
+
+        </details>
+
 </header>
 
-<main>
-    <!--Projekter-->
-    <section class="porfolio-card">
+<main class="container">
+
+    <section class="intro text-center py-3">
+
+        <h1>
+            <img src="img/ca-logo-2-1.png"
+                 alt="Portfolio - Cecilie Andreasen - Multimediedesigner"
+                 class="portfolio-logo img-fluid">
+        </h1>
+
+    </section>
+
+    <section class="hero text-center mb-4">
+        <img src="img/forside-kamera.png" alt="Forside billede på portfolio"
+             class="hero-billede img-fluid">
+
+    </section>
+
+    <section class="row g-3 mb-4">
+        <div class="col-12 col-md-4">
+            <a href="projekter.html" class="portfolio-kort">
+                <img src="img/projekter.png" alt="Projekt-kort" class="kort-billede img-fluid">
+                <h2>Projekter</h2>
+            </a>
+        </div>
+
+        <div class="col-12 col-md-4">
+            <a href="designproces.html" class="portfolio-kort">
+                <img src="img/designproces.png" alt="Design-kort" class="kort-billede img-fluid">
+                <h2>Designproces</h2>
+            </a>
+        </div>
+
+        <div class="col-12 col-md-4">
+            <a href="kontaktinformation.html" class="portfolio-kort">
+                <img src="img/kontaktinformation.png" alt="Kontakt.kort" class="kort-billede img-fluid">
+            </a>
+        </div>
 
     </section>
 
 </main>
+
 </body>
 </html>

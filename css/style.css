@@ -1,0 +1,53 @@
+/* GENERELT */
+
+body {
+    background-color: #F2E9DE;
+    color: #49392E;
+    font-family: Georgia, serif;
+
+    background-image: url("../img/venstre-blomst-oppe.png"),
+    url("../img/højre-blomst-oppe.png");
+
+    background-position: top left, top right;
+    background-repeat: no-repeat;
+    background-size: 80px, 80px;
+}
+
+
+/* HEADER */
+
+#logo {
+    width: 110px;
+    height: auto;
+}
+
+/* BURGERMENU */
+
+.burgermenu summary {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    list-style: none;
+    padding: 8px;
+}
+
+.burgermenu summary::-webkit-details-marker {
+    display: none;
+}
+
+.burgermenu summary span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #49392E;
+    border-radius: 2px;
+}
+
+/* INTRODUKTION */
+
+.portfolio-logo {
+    width: 280px;
+    height: auto;
+}
+
