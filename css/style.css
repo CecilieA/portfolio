@@ -1,106 +1,239 @@
+/* SKRIFTTYPER */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+@font-face {
+    font-family: 'Catchy Mager';
+    src: url('../fonts/Catchy Mager.otf') format('opentype');
+    font-display: swap;
+}
+
 /* GENERELT */
 
 body {
     background-color: #F2E9DE;
     color: #49392E;
-    font-family: Georgia, serif;
+    font-family: 'DM Sans', sans-serif;
 
-    background-image: url("../img/venstre-blomst-oppe.png"),
-    url("../img/højre-blomst-oppe.png");
+    background-image:
+            url('../img/venstre-blomst-oppe.png'),
+            url('../img/højre-blomst-oppe.png');
 
-    background-position: top left, top right;
+    background-position:
+            top left,
+            top right;
+
     background-repeat: no-repeat;
-    background-size: 80px, 80px;
+
+    background-size: 180px auto, 180px auto;
 }
 
+/* OVERSKRIFTER */
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Catchy Mager', serif;
+    font-weight: normal;
+}
 
 /* HEADER */
 
-#logo {
-    width: 110px;
+header {
+    padding: 20px 5%;
+}
+
+.header-logo {
+    width: 100px;
     height: auto;
 }
 
-/* BURGERMENU */
+/* NAVIGATION */
 
-.burgermenu summary {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-    cursor: pointer;
-    list-style: none;
-    padding: 8px;
+.desktop-menu {
+    gap: 30px;
+    margin-right: 120px;
 }
 
-.burgermenu summary::-webkit-details-marker {
-    display: none;
+.desktop-menu a {
+    color: #49392E;
+    text-decoration: none;
+    font-size: 16px;
 }
 
-.burgermenu summary span {
-    display: block;
-    width: 25px;
-    height: 3px;
-    background-color: #49392E;
-    border-radius: 2px;
+.desktop-menu a:hover {
+    text-decoration: underline;
 }
 
-/* INTRODUKTION */
+/* HERO-SEKTION */
+
+.hero-sektion {
+    background-color: #B2947E;
+    width: 80%;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 5px;
+    gap: 30px;
+}
+
+.hero-sektion h1 {
+    width: 55%;
+    text-align: center;
+    margin: 0;
+}
 
 .portfolio-logo {
-    width: 280px;
+    width: 100%;
+    max-width: 400px;
     height: auto;
+}
+
+.hero-billede {
+    width: 40%;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* FORSIDENS TRE KORT */
+
+.portfolio-kort-sektion {
+    width: 80%;
+    margin: 40px auto;
 }
 
 .portfolio-kort {
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: center;
-    gap: 15px;
+    justify-content: center;
+    gap: 20px;
     background-color: #B2947E;
-    color: #49392E;
+    color: #FFFFFF;
     text-decoration: none;
-    border-radius: 10px;
-    min-height: 120px;
-    padding: 20px;
+    border-radius: 5px;
+    padding: 25px;
+    height: 100%;
+    min-height: 280px;
 }
 
-.kort-billede{
-    width: 100px;
-    height: auto;
+.kort-billede {
+    width: 100%;
+    max-width: 180px;
+    height: 180px;
+    object-fit: contain;
+}
+
+.portfolio-kort h2 {
+    font-size: 24px;
+    text-align: center;
+    margin: 0;
+}
+
+.portfolio-kort:hover {
+    background-color: #967762;
+    color: #FFFFFF;
+}
+
+/* LINKEDIN OG GITHUB */
+
+.sociale-links {
+    width: 80%;
+    margin: 40px auto;
+    gap: 30px;
+}
+
+.social-knap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 45%;
+    background-color: #B2947E;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 15px 25px;
+    border-radius: 5px;
+}
+
+.social-knap span {
+    font-size: 26px;
+}
+
+.social-knap:hover {
+    background-color: #967762;
+    color: #FFFFFF;
 }
 
 /* FOOTER */
 
 footer {
     background-color: #B2947E;
-    color: #49392E;
+    color: #FFFFFF;
+    padding: 40px 10%;
+    margin-top: 60px;
+
+    background-image:
+            url('../img/venstre-nede-blomst.png'),
+            url('../img/højre-nede-blomst.png');
+
+    background-position:
+            bottom left,
+            bottom right;
+
+    background-repeat: no-repeat;
+
+    background-size: 180px auto, 180px auto;
 }
 
 .footer-logo {
-    width: 110px;
+    width: 120px;
     height: auto;
     margin-bottom: 15px;
 }
 
+.footer-venstre {
+    text-align: center;
+}
+
+.footer-kontakt {
+    text-align: left;
+}
+
 footer p {
-    font-size: 12px;
-    margin-bottom: 5px;
+    font-size: 16px;
+    margin-bottom: 8px;
 }
 
 /* UNDERSIDERNES OVERSKRIFTER */
 
 .side-overskrift {
-    font-size: 38px;
-    font-weight: normal;
-    color: #49392E;
+    font-size: 48px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* PROJEKTER */
+
+.projekter-side {
+    width: 80%;
+    margin: 40px auto;
 }
 
 /* STUDIEPROJEKTER */
 
 .studieprojekter h2 {
-    font-size: 24px;
-    font-weight: normal;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+/* PRIVATE PROJEKTER */
+
+.privateprojekter {
+    margin-top: 60px;
+    min-height: 150px;
+}
+
+.privateprojekter h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
 }
 
 /* PROJEKTKORT */
@@ -108,17 +241,19 @@ footer p {
 .projekt-kort {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 25px;
     background-color: #B2947E;
     color: #FFFFFF;
-    border-radius: 10px;
-    padding: 12px;
+    border-radius: 5px;
+    padding: 25px;
+    height: 100%;
+    min-height: 220px;
 }
 
 /* PROJEKTBILLEDER */
 
 .projekt-billede {
-    width: 32%;
+    width: 40%;
     height: auto;
     border-radius: 5px;
     flex-shrink: 0;
@@ -132,59 +267,68 @@ footer p {
 }
 
 .projekt-tekst h3 {
-    font-size: 16px;
-    font-weight: normal;
-    margin-bottom: 5px;
+    font-size: 24px;
+    margin-bottom: 15px;
 }
 
 .projekt-tekst ul {
-    font-size: 12px;
-    padding-left: 15px;
+    font-size: 16px;
+    padding-left: 20px;
     margin-bottom: 0;
 }
 
-/* PRIVATE PROJEKTER */
+/* DESIGNPROCES */
 
-.privateprojekter {
-    min-height: 150px;
-}
-
-.privateprojekter h2 {
-    font-size: 24px;
-    font-weight: normal;
+.designproces-side {
+    width: 80%;
+    margin: 40px auto;
 }
 
 /* DESIGNPROCES INTRODUKTION */
-.design-intro h2{
-    font-size: 24px;
-    font-weight: normal;
+
+.design-intro {
+    margin-bottom: 40px;
 }
 
-.design-intro p{
-    font-size: 14px;
-    margin-bottom: 5px;
+.design-intro h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
 }
 
-.design-intro ul{
-    font-size: 14px;
+.design-intro p {
+    font-size: 16px;
+    line-height: 1.6;
 }
 
-.design-intro-billede{
-    width: 100%;
-    max-width: 180px;
-    height: auto;
+/* TEASERPROCES */
+
+.teaserproces {
+    margin-top: 60px;
+    min-height: 150px;
+}
+
+.teaserproces h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
 }
 
 /* DESIGNPROCES KORT */
 
+.designprocesser {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
 .design-kort {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 30px;
     background-color: #B2947E;
     color: #FFFFFF;
     border-radius: 5px;
-    padding: 20px;
+    padding: 30px;
+    min-height: 220px;
 }
 
 /* DESIGNPROCES TEKST */
@@ -195,12 +339,14 @@ footer p {
 }
 
 .design-tekst h3 {
-    font-size: 18px;
-    font-weight: normal;
+    font-size: 28px;
+    margin-bottom: 15px;
 }
 
 .design-tekst p {
-    font-size: 14px;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 0;
 }
 
 /* DESIGNPROCES BILLEDER */
@@ -209,7 +355,7 @@ footer p {
     width: 50%;
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 15px;
 }
 
 .design-billeder img {
@@ -217,74 +363,87 @@ footer p {
     min-width: 0;
     width: 0;
     height: auto;
-}
-
-/* TEASERPROCES */
-
-.teaserproces {
-    margin-top: 50px;
-}
-
-.teaserproces h2 {
-    font-size: 24px;
-    font-weight: normal;
-    margin-bottom: 15px;
+    border-radius: 5px;
 }
 
 /* KONTAKTINFORMATION */
 
+.kontakt-side {
+    width: 80%;
+    margin: 40px auto;
+}
+
+/* KONTAKTOPLYSNINGER */
+
+.kontakt {
+    margin-bottom: 40px;
+}
+
 .kontakt h2 {
-    font-size: 24px;
-    font-weight: normal;
+    font-size: 32px;
     margin-bottom: 20px;
 }
 
 .kontakt p {
-    font-size: 14px;
+    font-size: 16px;
     margin-bottom: 12px;
-}
-
-.kontakt .d-flex {
-    gap: 10px;
-    flex-wrap: wrap;
 }
 
 /* OM MIG */
 
+.om-mig {
+    gap: 40px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+/* PORTRÆTBILLEDE */
+
 .portraet {
-    width: 120px;
+    width: 30%;
+    max-width: 300px;
     height: auto;
+    border-radius: 5px;
+}
+
+/* OM MIG TEKST */
+
+.om-mig-tekst {
+    flex: 1;
 }
 
 .om-mig h2 {
-    font-size: 18px;
-    font-weight: normal;
+    font-size: 32px;
+    margin-bottom: 20px;
 }
 
 .om-mig p {
-    font-size: 14px;
-    line-height: 1.5;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
 }
 
 /* KONTAKTKNAPPER */
 
-/*Placering af knapperne*/
 .kontakt-knapper {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 20px;
+    margin-top: 40px;
+    margin-bottom: 40px;
 }
 
 .kontakt-knap {
     display: block;
-    width: 75%;
-    max-width: 300px;
+    width: 40%;
+    max-width: 350px;
     background-color: #B2947E;
     color: #FFFFFF;
     text-align: center;
     text-decoration: none;
-    padding: 12px;
+    font-size: 20px;
+    padding: 15px;
     border-radius: 5px;
 }
 
@@ -293,55 +452,407 @@ footer p {
     color: #FFFFFF;
 }
 
-/* DESKTOP NAVIGATION */
+/* MOBILMENU */
 
-.desktop-menu {
+.mobil-menu {
+    display: none;
+    position: relative;
+}
+
+/* BURGERIKON */
+
+.mobil-menu summary {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.mobil-menu summary::-webkit-details-marker {
     display: none;
 }
 
-.desktop-menu a {
-    color: #49392E;
+.mobil-menu summary span {
+    display: block;
+    width: 30px;
+    height: 3px;
+    background-color: #49392E;
+    border-radius: 2px;
+}
+
+/* MOBIL NAVIGATIONSLINKS */
+
+.mobil-links {
+    position: absolute;
+    top: 40px;
+    right: 0;
+    width: 220px;
+    background-color: #B2947E;
+    border-radius: 5px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 1000;
+}
+
+.mobil-links a {
+    color: #FFFFFF;
     text-decoration: none;
     font-size: 16px;
 }
 
-.desktop-menu a:hover {
-    text-decoration: underline;
-}
-
-/* DESKTOP VERSION */
-
-@media (min-width: 768px) {
-
-    .burgermenu {
-        display: none;
-    }
-
-    .desktop-menu {
-        display: flex;
-        align-items: center;
-        gap: 30px;
-    }
-
-}
-
-/* MOBILVERSION */
+/* RESPONSIV NAVIGATION */
 
 @media (max-width: 767px) {
 
-    .design-kort {
-        flex-direction: column;
+    .desktop-menu {
+        display: none !important;
     }
 
-    .design-billeder {
-        width: 100%;
+    .mobil-menu {
+        display: block;
+    }
+
+    .header-logo {
+        width: 75px;
     }
 
 }
 
-.side-overskrift {
-    font-size: 38px;
-    font-weight: normal;
-    color: #49392E;
+/* RESPONSIV FORSIDE */
+
+@media (max-width: 767px) {
+
+    /* HERO-SEKTION */
+
+    .hero-sektion {
+        flex-direction: column;
+        width: 90%;
+        margin: 20px auto;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .hero-sektion h1 {
+        width: 100%;
+    }
+
+    .portfolio-logo {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .hero-billede {
+        width: 100%;
+        max-width: 350px;
+    }
+
+
+    /* FORSIDENS TRE KORT */
+
+    .portfolio-kort-sektion {
+        width: 90%;
+        margin: 30px auto;
+    }
+
+    .portfolio-kort {
+        min-height: 220px;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .kort-billede {
+        max-width: 150px;
+        height: 150px;
+    }
+
+    .portfolio-kort h2 {
+        font-size: 22px;
+    }
+
+
+    /* LINKEDIN OG GITHUB */
+
+    .sociale-links {
+        flex-direction: column;
+        width: 90%;
+        margin: 30px auto;
+        gap: 15px;
+    }
+
+    .social-knap {
+        width: 100%;
+        font-size: 18px;
+        padding: 12px 20px;
+    }
+
+}
+
+/* RESPONSIV PROJEKTER */
+
+@media (max-width: 767px) {
+
+    /* SIDENS INDHOLD */
+
+    .projekter-side {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    /* UNDERSIDERNES OVERSKRIFTER */
+
+    .side-overskrift {
+        font-size: 38px;
+        margin-bottom: 30px;
+    }
+
+    /* STUDIEPROJEKTER */
+
+    .studieprojekter h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    /* PROJEKTKORT */
+
+    .projekt-kort {
+        gap: 12px;
+        padding: 12px;
+        min-height: 150px;
+    }
+
+    .projekt-billede {
+        width: 32%;
+    }
+
+    /* PROJEKTTEKST */
+
+    .projekt-tekst h3 {
+        font-size: 18px;
+        margin-bottom: 8px;
+    }
+
+    .projekt-tekst ul {
+        font-size: 14px;
+        padding-left: 15px;
+    }
+
+    /* PRIVATE PROJEKTER */
+
+    .privateprojekter {
+        margin-top: 40px;
+        min-height: 100px;
+    }
+
+    .privateprojekter h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+}
+
+/* RESPONSIV DESIGNPROCES */
+
+@media (max-width: 767px) {
+
+    /* SIDENS INDHOLD */
+
+    .designproces-side {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+
+    /* INTRODUKTION */
+
+    .design-intro {
+        margin-bottom: 30px;
+    }
+
+    .design-intro h2 {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    .design-intro p {
+        font-size: 14px;
+    }
+
+
+    /* DESIGNPROCESKORT */
+
+    .designprocesser {
+        gap: 20px;
+    }
+
+    .design-kort {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px;
+        gap: 20px;
+        min-height: 0;
+    }
+
+
+    /* DESIGNPROCES TEKST */
+
+    .design-tekst h3 {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    .design-tekst p {
+        font-size: 14px;
+    }
+
+
+    /* DESIGNPROCES BILLEDER */
+
+    .design-billeder {
+        width: 100%;
+        gap: 10px;
+    }
+
+
+    /* TEASERPROCES */
+
+    .teaserproces {
+        margin-top: 40px;
+    }
+
+    .teaserproces h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+}
+
+/* RESPONSIV KONTAKTINFORMATION */
+
+@media (max-width: 767px) {
+
+    /* SIDENS INDHOLD */
+
+    .kontakt-side {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+
+    /* KONTAKTOPLYSNINGER */
+
+    .kontakt {
+        margin-bottom: 30px;
+    }
+
+    .kontakt h2 {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    .kontakt p {
+        font-size: 14px;
+        margin-bottom: 10px;
+        overflow-wrap: anywhere;
+    }
+
+
+    /* OM MIG */
+
+    .om-mig {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .om-mig-tekst {
+        width: 100%;
+    }
+
+    .om-mig h2 {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    .om-mig p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+
+    /* PORTRÆTBILLEDE */
+
+    .portraet {
+        width: 60%;
+        max-width: 200px;
+    }
+
+
+    /* KONTAKTKNAPPER */
+
+    .kontakt-knapper {
+        gap: 15px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .kontakt-knap {
+        width: 80%;
+        max-width: 300px;
+        font-size: 18px;
+        padding: 12px;
+    }
+
+}
+
+/* RESPONSIV FOOTER */
+
+@media (max-width: 767px) {
+
+    footer {
+        flex-direction: column;
+        gap: 25px;
+        padding: 30px 5%;
+        margin-top: 40px;
+    }
+
+    .footer-logo {
+        width: 90px;
+        margin-bottom: 10px;
+    }
+
+    .footer-venstre {
+        text-align: center;
+        width: 100%;
+    }
+
+    .footer-kontakt {
+        text-align: center;
+        width: 100%;
+    }
+
+    footer p {
+        font-size: 14px;
+        margin-bottom: 6px;
+        overflow-wrap: anywhere;
+    }
+
+}
+
+/* RESPONSIVE BLOMSTER */
+
+@media (max-width: 767px) {
+
+    body {
+        background-size: 70px auto, 70px auto;
+    }
+
+    footer {
+        background-size: 70px auto, 70px auto;
+    }
+
 }
 
