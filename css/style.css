@@ -51,3 +51,203 @@ body {
     height: auto;
 }
 
+.portfolio-kort {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    background-color: #B2947E;
+    color: #49392E;
+    text-decoration: none;
+    border-radius: 10px;
+    min-height: 120px;
+    padding: 20px;
+}
+
+.kort-billede{
+    width: 100px;
+    height: auto;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #B2947E;
+    color: #49392E;
+}
+
+.footer-logo {
+    width: 110px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+/* UNDERSIDERNES OVERSKRIFTER */
+
+.side-overskrift {
+    font-size: 38px;
+    font-weight: normal;
+    color: #49392E;
+}
+
+/* STUDIEPROJEKTER */
+
+.studieprojekter h2 {
+    font-size: 24px;
+    font-weight: normal;
+}
+
+/* PROJEKTKORT */
+
+.projekt-kort {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #B2947E;
+    color: #FFFFFF;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+/* PROJEKTBILLEDER */
+
+.projekt-billede {
+    width: 32%;
+    height: auto;
+    border-radius: 5px;
+    flex-shrink: 0;
+}
+
+/* PROJEKTTEKST */
+
+.projekt-tekst {
+    flex: 1;
+    min-width: 0;
+}
+
+.projekt-tekst h3 {
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+
+.projekt-tekst ul {
+    font-size: 12px;
+    padding-left: 15px;
+    margin-bottom: 0;
+}
+
+/* PRIVATE PROJEKTER */
+
+.privateprojekter {
+    min-height: 150px;
+}
+
+.privateprojekter h2 {
+    font-size: 24px;
+    font-weight: normal;
+}
+
+/* DESIGNPROCES INTRODUKTION */
+.design-intro h2{
+    font-size: 24px;
+    font-weight: normal;
+}
+
+.design-intro p{
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.design-intro ul{
+    font-size: 14px;
+}
+
+.design-intro-billede{
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+}
+
+/* DESIGNPROCES KORT */
+
+.design-kort {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #B2947E;
+    color: #FFFFFF;
+    border-radius: 5px;
+    padding: 20px;
+}
+
+/* DESIGNPROCES TEKST */
+
+.design-tekst {
+    flex: 1;
+    min-width: 0;
+}
+
+.design-tekst h3 {
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.design-tekst p {
+    font-size: 14px;
+}
+
+/* DESIGNPROCES BILLEDER */
+
+.design-billeder {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.design-billeder img {
+    flex: 1;
+    min-width: 0;
+    width: 0;
+    height: auto;
+}
+
+/* TEASERPROCES */
+
+.teaserproces {
+    margin-top: 50px;
+}
+
+.teaserproces h2 {
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+/* MOBILVERSION */
+
+@media (max-width: 767px) {
+
+    .design-kort {
+        flex-direction: column;
+    }
+
+    .design-billeder {
+        width: 100%;
+    }
+
+}
+
+.side-overskrift {
+    font-size: 38px;
+    font-weight: normal;
+    color: #49392E;
+}
+

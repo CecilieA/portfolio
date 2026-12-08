@@ -3,14 +3,148 @@
 <head>
     <meta charset="UTF-8">
     <title>Designproces</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
 
 </head>
 <body>
+<header class="container-fluid d-flex justify-content-between align-items-center p-3">
 
-<nav>
+<a href="index.html">
+    <img src="img/secondary-logo-1.png" alt="Cecilie Andreasen logo" id="logo">
+</a>
 
-</nav>
+<details class="burgermenu">
 
+    <summary aria-label="Åbn eller luk menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </summary>
+
+    <nav class="position-absolute rounded p-3 shadow-sm">
+
+        <h2 class="text-center">Menu</h2>
+
+        <div class="d-flex flex-column gap-2">
+
+            <a href="index.html">Forside</a>
+
+            <a href="kontaktinformation.html">Kontaktinformation</a>
+
+            <a href="projekter.html">Projekter</a>
+
+            <a href="designproces.html">Designproces</a>
+
+        </div>
+
+    </nav>
+
+</details>
+
+</header>
+
+<main class="container">
+    <section class="text-center py-4">
+        <h1 class="side-overskrift">Designproces</h1>
+    </section>
+
+    <section class="design-intro row align-items-center mb-4">
+        <div class="col-8">
+            <h2>Hvordan jeg arbejder når jeg designer en opgave til en hjemmeside?</h2>
+            <p>Jeg starter med at undersøge:</p>
+            <ul>
+                <li>Desk research</li>
+                <li>Observationer</li>
+                <li>Interviews</li>
+                <li>Segmenteringer</li>
+                <li>Persona</li>
+            </ul>
+        </div>
+
+        <div class="col-4">
+            <img src="img/pensler.png" alt="Pensler" class="design-intro-billede img-fluid">
+        </div>
+    </section>
+
+    <section class="designproces mb-4">
+        <!-- Skitser -->
+        <article class="design-kort mb-3">
+            <div class="design-tekst">
+                <h3>Skitser</h3>
+                <p>Inden jeg starter med at designe en hjemmeside, laver jeg nogle skitser på papir for at få en ide om, hvordan hjemmesiden skal se ud.</p>
+            </div>
+
+            <div class="design-billeder">
+                <img src="img/lo-fi-wireframe1.png" alt="Lo-fi wireframe til desktop" class="img-fluid">
+                <img src="img/lo-fi-wireframe2.png" alt="Lo-fi wireframe til mobil" class="img-fluid">
+            </div>
+        </article>
+
+        <!--Wireframes-->
+        <article class="design-kort mb-3">
+            <div class="design-tekst">
+                <p>Efterfølgende vil jeg lave den i Figma uden at give det oprindelige design, men så man kan visualisere sig, hvordan den kommer til at se ud</p>
+            </div>
+
+            <div class="design-billeder">
+                <img src="img/hi-fi-wireframe.png" alt="Desktop wireframe" class="img-fluid">
+                <img src="img/hi-fi-wireframe2.png" alt="Mobil wireframe" class="img-fluid">
+            </div>
+        </article>
+
+        <!--Mock-up og Prototype-->
+        <article class="design-kort mb-3">
+            <div class="design-tekst">
+                <p>Efter skitserne vil jeg lave en mocl-up, hvor jeg går efter hi-fi wireframes.</p>
+                <p>Her vil jeg efterfølgende lave en klikbar prototype i Figma og lave tests af den, for at se om designet vil give mening for brugerne</p>
+                <p>Alt det vil jeg gøre, inden jeg begynder at kode selve hjemmesiden.</p>
+            </div>
+
+            <div class="design-billeder">
+                <img src="img/mock-up.png" alt="Mock-up af hjemmesiden" class="img-fluid">
+            </div>
+        </article>
+    </section>
+
+    <section class="teaserproces mb-4">
+        <h2>Hvordan studiegruppen og jeg vil gøre når man skal filme en teaser</h2>
+
+        <!--Brainstorm-->
+        <article class="design-kort mb-3">
+            <div class="design-tekst">
+                <p>Startede med at lave en brainstorm for alle de ideer, man har, så man kan se, hvad man når frem til.</p>
+            </div>
+
+            <div class="design-billeder">
+                <img src="img/brainstorm.png" alt="Studiegruppens brainstorm" class="img-fluid">
+            </div>
+        </article>
+
+        <!--Storyboard-->
+        <article class="design-kort mb-3">
+            <div class="design-tekst">
+                <p>Når man er kommet frem til en ide om, hvad man skal filme om, vil man typisk lave et storyboard. I dette tilfælde er der blevet lavet et håndtegnet storyboard.</p>
+            </div>
+
+            <div class="design-billeder">
+                <img src="img/storyboard.png" alt="Studiegruppen håndtegnede storyboard" class="img-fluid">
+            </div>
+        </article>
+    </section>
+
+</main>
+
+
+<footer class="text-center py-4">
+    <a href="index.html">
+        <img src="img/ca-monogram.png" alt="Cecilie Andreasen" class="footer-logo">
+    </a>
+    <p>© 2026 Cecilie Andreasen</p>
+    <p>Multimediedesigner</p>
+    <p>E-mail: cea007@edu.zealand.dk</p>
+    <p>Tlf: +45 51 30 92 66</p>
+    <p>LinkedIn: Cecilie Andreasen</p>
+</footer>
 </body>
 </html>
