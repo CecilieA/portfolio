@@ -231,6 +231,41 @@ footer p {
     margin-bottom: 15px;
 }
 
+/* KONTAKTINFORMATION */
+
+.kontakt h2 {
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.kontakt p {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.kontakt .d-flex {
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* OM MIG */
+
+.portraet {
+    width: 120px;
+    height: auto;
+}
+
+.om-mig h2 {
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.om-mig p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
 /* MOBILVERSION */
 
 @media (max-width: 767px) {
