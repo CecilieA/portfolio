@@ -1,137 +1,66 @@
 <!DOCTYPE html>
 <html lang="da">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Kontaktinformation | Portfolio</title>
-
     <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-
-<header class="container-fluid d-flex justify-content-between align-items-center">
-
-    <a href="index.html">
-        <img src="img/ca-monogram.png"
-             alt="Cecilie Andreasen logo"
-             class="header-logo">
-    </a>
-
-    <!-- DESKTOP NAVIGATION -->
-
-    <nav class="desktop-menu d-flex">
-
+<header class="container-fluid d-flex justify-content-between align-items-center gap-3">
+    <a href="index.html"><img src="img/ca-monogram.png" alt="Cecilie Andreasen logo" class="header-logo img-fluid"></a>
+    <nav class="desktop-menu d-none d-lg-flex flex-wrap justify-content-end">
         <a href="projekter.html">Projekter</a>
         <a href="designproces.html">Designproces</a>
         <a href="kontaktinformation.html">Kontaktinformation</a>
         <a href="index.html">Forside</a>
-
     </nav>
-
-    <!-- MOBIL NAVIGATION -->
-
-    <details class="mobil-menu">
-
-        <summary aria-label="Navigationsmenu">
-            <span></span>
-            <span></span>
-            <span></span>
-        </summary>
-
+    <details class="mobil-menu d-block d-lg-none">
+        <summary aria-label="Navigationsmenu"><span></span><span></span><span></span></summary>
         <nav class="mobil-links">
-
             <a href="projekter.html">Projekter</a>
             <a href="designproces.html">Designproces</a>
             <a href="kontaktinformation.html">Kontaktinformation</a>
             <a href="index.html">Forside</a>
-
         </nav>
-
     </details>
-
 </header>
 
 <main class="kontakt-side">
-
     <h1 class="side-overskrift">Information</h1>
-
     <section class="kontakt">
-
         <h2>Kontaktinformation</h2>
-
         <p>Navn: Cecilie Andreasen</p>
         <p>E-mail: cea007@edu.zealand.dk</p>
         <p>Tlf: +45 51 30 92 66</p>
         <p>LinkedIn: Cecilie Andreasen</p>
-
     </section>
-
-    <section class="om-mig d-flex align-items-center">
-
-        <img src="img/profil-billede.png"
-             alt="Portrætbillede af Cecilie Andreasen"
-             class="portraet">
-
+    <section class="om-mig d-flex flex-column flex-md-row align-items-center gap-3 gap-md-5">
+        <img src="img/profil-billede.png" alt="Portrætbillede af Cecilie Andreasen" class="portraet img-fluid">
         <div class="om-mig-tekst">
-
             <h2>Om mig</h2>
-
-            <p>
-                Mit navn er Cecilie Andreasen, og jeg studerer
-                til multimediedesigner. Jeg har en stor interesse
-                for kreativitet, grafisk design, fotografering
-                og digitalt design.
-            </p>
-
-            <p>
-                Jeg kan godt lide at arbejde med visuelle
-                løsninger, hvor æstetik, funktionalitet og
-                brugervenlighed går hånd i hånd.
-            </p>
-
+            <p>Mit navn er Cecilie Andreasen, og jeg studerer til multimediedesigner. Jeg har en stor interesse for kreativitet, grafisk design, fotografering og digitalt design.</p>
+            <p>Jeg kan godt lide at arbejde med visuelle løsninger, hvor æstetik, funktionalitet og brugervenlighed går hånd i hånd.</p>
         </div>
-
     </section>
-
-    <div class="kontakt-knapper">
-        <a href="cv.pdf" target="_blank" rel="noopener noreferrer" class="kontakt-knap">
-            Se mit CV
-        </a>
-        <a href="https://www.linkedin.com/in/cecilie-andreasen-75427a299/" target="_blank" rel="noopener noreferrer" class="kontakt-knap">
-            LinkedIn
-        </a>
+    <div class="kontakt-knapper d-flex flex-column align-items-center gap-3 gap-md-4">
+        <a href="cv.pdf" target="_blank" rel="noopener noreferrer" class="kontakt-knap">Se mit CV</a>
+        <a href="https://www.linkedin.com/in/cecilie-andreasen-75427a299/" target="_blank" rel="noopener noreferrer" class="kontakt-knap">LinkedIn</a>
     </div>
-
 </main>
 
-<footer class="d-flex justify-content-between align-items-center">
-
-    <div class="footer-venstre">
-
-        <a href="index.html">
-            <img src="img/ca-monogram.png"
-                 alt="Cecilie Andreasen"
-                 class="footer-logo">
-        </a>
-
+<footer class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-4">
+    <div class="footer-venstre text-center">
+        <a href="index.html"><img src="img/ca-monogram.png" alt="Cecilie Andreasen" class="footer-logo img-fluid"></a>
         <p>© 2026 Cecilie Andreasen</p>
         <p>Multimediedesigner</p>
-
     </div>
-
-    <div class="footer-kontakt">
-
+    <div class="footer-kontakt text-center text-md-start">
         <p>E-mail: cea007@edu.zealand.dk</p>
         <p>Tlf: +45 51 30 92 66</p>
         <p>LinkedIn: Cecilie Andreasen</p>
-
     </div>
-
 </footer>
-
 </body>
 </html>

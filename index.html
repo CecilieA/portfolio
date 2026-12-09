@@ -6,123 +6,69 @@
     <title>Portfolio</title>
     <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
-
 </head>
 <body>
-
-<header class="container-fluid d-flex justify-content-between align-items-center">
-
-    <a href="index.html">
-        <img src="img/ca-monogram.png"
-             alt="Cecilie Andreasen logo"
-             class="header-logo">
-    </a>
-
-    <!-- DESKTOP NAVIGATION -->
-
-    <nav class="desktop-menu d-flex">
-
+<header class="container-fluid d-flex justify-content-between align-items-center gap-3">
+    <a href="index.html"><img src="img/ca-monogram.png" alt="Cecilie Andreasen logo" class="header-logo img-fluid"></a>
+    <nav class="desktop-menu d-none d-lg-flex flex-wrap justify-content-end">
         <a href="projekter.html">Projekter</a>
         <a href="designproces.html">Designproces</a>
         <a href="kontaktinformation.html">Kontaktinformation</a>
         <a href="index.html">Forside</a>
-
     </nav>
-
-    <!-- MOBIL NAVIGATION -->
-
-    <details class="mobil-menu">
-
-        <summary aria-label="Navigationsmenu">
-            <span></span>
-            <span></span>
-            <span></span>
-        </summary>
-
+    <details class="mobil-menu d-block d-lg-none">
+        <summary aria-label="Navigationsmenu"><span></span><span></span><span></span></summary>
         <nav class="mobil-links">
-
             <a href="projekter.html">Projekter</a>
             <a href="designproces.html">Designproces</a>
             <a href="kontaktinformation.html">Kontaktinformation</a>
             <a href="index.html">Forside</a>
-
         </nav>
-
     </details>
-
 </header>
 
 <main>
-    <section class="hero-sektion d-flex align-items-center justify-content-between">
-        <h1>
-            <img src="img/ca-logo-2-1.png" alt="Cecilie Andreasen" class="portfolio-logo">
-        </h1>
-        <img src="img/forside-kamera.png" alt="Kamerabillede" class="portfolio-logo">
+    <section class="hero-sektion d-flex flex-column flex-md-row align-items-center justify-content-between gap-3 gap-md-4 p-3 p-md-4">
+        <h1><img src="img/ca-logo-2-1.png" alt="Cecilie Andreasen" class="portfolio-logo img-fluid"></h1>
+        <img src="img/forside-kamera.png" alt="Kamerabillede" class="hero-billede img-fluid">
     </section>
-
     <section class="portfolio-kort-sektion row g-4">
         <div class="col-12 col-md-4">
-            <a href="projekter.html" class="portfolio-kort">
-                <img src="img/projekter.png" alt="Projekter" class="kort-billede">
+            <a href="projekter.html" class="portfolio-kort d-flex flex-column align-items-center justify-content-center gap-3 gap-md-4 p-3 p-md-4 h-100">
+                <img src="img/projekter.png" alt="" class="kort-billede img-fluid">
                 <h2>Projekter</h2>
             </a>
         </div>
-
         <div class="col-12 col-md-4">
-            <a href="designproces.html" class="portfolio-kort">
-                <img src="img/designproces.png" alt="designproces" class="kort-billede">
+            <a href="designproces.html" class="portfolio-kort d-flex flex-column align-items-center justify-content-center gap-3 gap-md-4 p-3 p-md-4 h-100">
+                <img src="img/designproces.png" alt="" class="kort-billede img-fluid">
                 <h2>Designproces</h2>
             </a>
         </div>
-
         <div class="col-12 col-md-4">
-            <a href="kontaktinformation.html" class="portfolio-kort">
-                <img src="img/phone.png" alt="Kontakt" class="kort-billede">
+            <a href="kontaktinformation.html" class="portfolio-kort d-flex flex-column align-items-center justify-content-center gap-3 gap-md-4 p-3 p-md-4 h-100">
+                <img src="img/phone.png" alt="" class="kort-billede img-fluid">
                 <h2>Kontaktinformation</h2>
             </a>
         </div>
     </section>
-
-    <div class="sociale-links d-flex justify-content-between">
-
-        <a href="https://www.linkedin.com/in/cecilie-andreasen-75427a299/"
-           target="_blank" rel="noopener noreferrer"
-           class="social-knap">
-            LinkedIn <span>→</span>
-        </a>
-
-        <a href="https://github.com/CecilieA?tab=repositories"
-           target="_blank" rel="noopener noreferrer"
-           class="social-knap">
-            GitHub <span>→</span>
-        </a>
-
+    <div class="sociale-links row g-3 g-md-4">
+        <div class="col-12 col-md-6"><a href="https://www.linkedin.com/in/cecilie-andreasen-75427a299/" target="_blank" rel="noopener noreferrer" class="social-knap d-flex justify-content-between align-items-center">LinkedIn <span>→</span></a></div>
+        <div class="col-12 col-md-6"><a href="https://github.com/CecilieA?tab=repositories" target="_blank" rel="noopener noreferrer" class="social-knap d-flex justify-content-between align-items-center">GitHub <span>→</span></a></div>
     </div>
 </main>
 
-<footer class="d-flex justify-content-between align-items-center">
-
-    <div class="footer-venstre">
-
-        <a href="index.html">
-            <img src="img/ca-monogram.png"
-                 alt="Cecilie Andreasen"
-                 class="footer-logo">
-        </a>
-
+<footer class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-4">
+    <div class="footer-venstre text-center">
+        <a href="index.html"><img src="img/ca-monogram.png" alt="Cecilie Andreasen" class="footer-logo img-fluid"></a>
         <p>© 2026 Cecilie Andreasen</p>
         <p>Multimediedesigner</p>
-
     </div>
-
-    <div class="footer-kontakt">
-
+    <div class="footer-kontakt text-center text-md-start">
         <p>E-mail: cea007@edu.zealand.dk</p>
         <p>Tlf: +45 51 30 92 66</p>
         <p>LinkedIn: Cecilie Andreasen</p>
-
     </div>
-
 </footer>
 </body>
 </html>

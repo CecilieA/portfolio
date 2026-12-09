@@ -1,79 +1,42 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="da">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projekter</title>
     <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
-
 </head>
-
 <body>
-
-<header class="container-fluid d-flex justify-content-between align-items-center">
-
-    <a href="index.html">
-        <img src="img/ca-monogram.png"
-             alt="Cecilie Andreasen logo"
-             class="header-logo">
-    </a>
-
-    <!-- DESKTOP NAVIGATION -->
-
-    <nav class="desktop-menu d-flex">
-
+<header class="container-fluid d-flex justify-content-between align-items-center gap-3">
+    <a href="index.html"><img src="img/ca-monogram.png" alt="Cecilie Andreasen logo" class="header-logo img-fluid"></a>
+    <nav class="desktop-menu d-none d-lg-flex flex-wrap justify-content-end">
         <a href="projekter.html">Projekter</a>
         <a href="designproces.html">Designproces</a>
         <a href="kontaktinformation.html">Kontaktinformation</a>
         <a href="index.html">Forside</a>
-
     </nav>
-
-    <!-- MOBIL NAVIGATION -->
-
-    <details class="mobil-menu">
-
-        <summary aria-label="Navigationsmenu">
-            <span></span>
-            <span></span>
-            <span></span>
-        </summary>
-
+    <details class="mobil-menu d-block d-lg-none">
+        <summary aria-label="Navigationsmenu"><span></span><span></span><span></span></summary>
         <nav class="mobil-links">
-
             <a href="projekter.html">Projekter</a>
             <a href="designproces.html">Designproces</a>
             <a href="kontaktinformation.html">Kontaktinformation</a>
             <a href="index.html">Forside</a>
-
         </nav>
-
     </details>
-
 </header>
 
 <main class="projekter-side">
-
     <h1 class="side-overskrift">Projekter</h1>
-
     <section class="studieprojekter">
-
         <h2>Studieprojekter</h2>
-
         <div class="row g-4">
-
-            <!-- Tema 1 -->
-
             <div class="col-12 col-md-6">
-                <article class="projekt-kort">
-
-                    <img src="img/tema1.png"
-                         alt="Studieprojekt 1"
-                         class="projekt-billede">
-
+                <article class="projekt-kort d-flex align-items-center gap-3 gap-md-4 p-3 p-md-4 h-100">
+                    <img src="img/tema1.png" alt="Studieprojekt 1" class="projekt-billede img-fluid">
                     <div class="projekt-tekst">
                         <h3>Tema 1</h3>
-
                         <ul>
                             <li>Fundet hvilken stil hjemmesiden skulle have sammen med studiegruppen</li>
                             <li>Lavet moodboard og præsentationsmoodboard</li>
@@ -82,22 +45,13 @@
                             <li>Kodet hjemmesiden</li>
                         </ul>
                     </div>
-
                 </article>
             </div>
-
-            <!-- Tema 2 -->
-
             <div class="col-12 col-md-6">
-                <article class="projekt-kort">
-
-                    <img src="img/tema2.png"
-                         alt="Studieprojekt 2"
-                         class="projekt-billede">
-
+                <article class="projekt-kort d-flex align-items-center gap-3 gap-md-4 p-3 p-md-4 h-100">
+                    <img src="img/tema2.png" alt="Studieprojekt 2" class="projekt-billede img-fluid">
                     <div class="projekt-tekst">
                         <h3>Tema 2</h3>
-
                         <ul>
                             <li>Fået Swiss Style fra underviser</li>
                             <li>Lavet moodboard</li>
@@ -106,22 +60,13 @@
                             <li>Kodet hjemmesiden sammen med studiegruppen</li>
                         </ul>
                     </div>
-
                 </article>
             </div>
-
-            <!-- Tema 3 -->
-
             <div class="col-12 col-md-6">
-                <article class="projekt-kort">
-
-                    <img src="img/tema3.png"
-                         alt="Studieprojekt 3"
-                         class="projekt-billede">
-
+                <article class="projekt-kort d-flex align-items-center gap-3 gap-md-4 p-3 p-md-4 h-100">
+                    <img src="img/tema3.png" alt="Studieprojekt 3" class="projekt-billede img-fluid">
                     <div class="projekt-tekst">
                         <h3>Tema 3</h3>
-
                         <ul>
                             <li>Der er blevet lavet en teaser</li>
                             <li>Fundet på ideen sammen med studiegruppen</li>
@@ -130,22 +75,13 @@
                             <li>Redigeret noget af teaseren</li>
                         </ul>
                     </div>
-
                 </article>
             </div>
-
-            <!-- Tema 4 -->
-
             <div class="col-12 col-md-6">
-                <article class="projekt-kort">
-
-                    <img src="img/tema4.png"
-                         alt="Studieprojekt 4"
-                         class="projekt-billede">
-
+                <article class="projekt-kort d-flex align-items-center gap-3 gap-md-4 p-3 p-md-4 h-100">
+                    <img src="img/tema4.png" alt="Studieprojekt 4" class="projekt-billede img-fluid">
                     <div class="projekt-tekst">
                         <h3>Tema 4</h3>
-
                         <ul>
                             <li>Lavet interview og observationer med en anden fra studiegruppen</li>
                             <li>Lavet Persona med hele gruppen</li>
@@ -153,48 +89,24 @@
                             <li>Lavet Mock-ups samt klikbar prototype</li>
                         </ul>
                     </div>
-
                 </article>
             </div>
-
         </div>
-
     </section>
-
-    <section class="privateprojekter">
-
-        <h2>Private projekter</h2>
-
-    </section>
-
+    <section class="privateprojekter"><h2>Private projekter</h2></section>
 </main>
 
-<footer class="d-flex justify-content-between align-items-center">
-
-    <div class="footer-venstre">
-
-        <a href="index.html">
-            <img src="img/ca-monogram.png"
-                 alt="Cecilie Andreasen"
-                 class="footer-logo">
-        </a>
-
+<footer class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-4">
+    <div class="footer-venstre text-center">
+        <a href="index.html"><img src="img/ca-monogram.png" alt="Cecilie Andreasen" class="footer-logo img-fluid"></a>
         <p>© 2026 Cecilie Andreasen</p>
         <p>Multimediedesigner</p>
-
     </div>
-
-    <div class="footer-kontakt">
-
+    <div class="footer-kontakt text-center text-md-start">
         <p>E-mail: cea007@edu.zealand.dk</p>
         <p>Tlf: +45 51 30 92 66</p>
         <p>LinkedIn: Cecilie Andreasen</p>
-
     </div>
-
 </footer>
-
-
-
 </body>
 </html>

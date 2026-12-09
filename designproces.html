@@ -1,161 +1,95 @@
 <!DOCTYPE html>
 <html lang="da">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Designproces | Portfolio</title>
-
     <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-
-<header class="container-fluid d-flex justify-content-between align-items-center">
-
-    <a href="index.html">
-        <img src="img/ca-monogram.png"
-             alt="Cecilie Andreasen logo"
-             class="header-logo">
-    </a>
-
-    <!-- DESKTOP NAVIGATION -->
-
-    <nav class="desktop-menu d-flex">
-
+<header class="container-fluid d-flex justify-content-between align-items-center gap-3">
+    <a href="index.html"><img src="img/ca-monogram.png" alt="Cecilie Andreasen logo" class="header-logo img-fluid"></a>
+    <nav class="desktop-menu d-none d-lg-flex flex-wrap justify-content-end">
         <a href="projekter.html">Projekter</a>
         <a href="designproces.html">Designproces</a>
         <a href="kontaktinformation.html">Kontaktinformation</a>
         <a href="index.html">Forside</a>
-
     </nav>
-
-    <!-- MOBIL NAVIGATION -->
-
-    <details class="mobil-menu">
-
-        <summary aria-label="Navigationsmenu">
-            <span></span>
-            <span></span>
-            <span></span>
-        </summary>
-
+    <details class="mobil-menu d-block d-lg-none">
+        <summary aria-label="Navigationsmenu"><span></span><span></span><span></span></summary>
         <nav class="mobil-links">
-
             <a href="projekter.html">Projekter</a>
             <a href="designproces.html">Designproces</a>
             <a href="kontaktinformation.html">Kontaktinformation</a>
             <a href="index.html">Forside</a>
-
         </nav>
-
     </details>
-
 </header>
+
 <main class="designproces-side">
-
     <h1 class="side-overskrift">Designproces</h1>
-
     <section class="design-intro">
-
         <h2>Min designproces</h2>
-
-        <p>
-            I min designproces arbejder jeg med at skabe
-            brugervenlige og visuelt gennemarbejdede digitale
-            løsninger. Jeg arbejder med forskellige metoder
-            og værktøjer, som hjælper mig fra den første idé
-            til det færdige produkt.
-        </p>
-
+        <p>I min designproces arbejder jeg med at skabe brugervenlige og visuelt gennemarbejdede digitale løsninger. Jeg arbejder med forskellige metoder og værktøjer, som hjælper mig fra den første idé til det færdige produkt.</p>
     </section>
-
-    <div class="designprocesser">
-        <article class="design-kort">
+    <div class="designprocesser d-flex flex-column gap-3 gap-md-4">
+        <article class="design-kort d-flex flex-column flex-md-row align-items-stretch align-items-md-center gap-3 gap-md-4 p-3 p-md-4">
             <div class="design-tekst">
-
                 <h3>Skitser</h3>
                 <p>Inden jeg starter med at designe en hjemmeside, laver jeg nogle skitser til hjemmesiden på papir med alt fra forsiden til undersiderne.</p>
             </div>
-
-            <div class="design-billeder">
-                <img src="img/lo-fi-wireframe1.png" alt="Lo-fi wireframe for Desktop">
-                <img src="img/lo-fi-wireframe2.png" alt="Lo-fi wireframe for Mobil">
+            <div class="design-billeder d-flex align-items-center gap-2 gap-md-3">
+                <img src="img/lo-fi-wireframe1.png" alt="Lo-fi wireframe for Desktop" class="img-fluid">
+                <img src="img/lo-fi-wireframe2.png" alt="Lo-fi wireframe for Mobil" class="img-fluid">
             </div>
         </article>
-
-        <article class="design-kort">
+        <article class="design-kort d-flex flex-column flex-md-row align-items-stretch align-items-md-center gap-3 gap-md-4 p-3 p-md-4">
             <div class="design-tekst">
                 <h3>Figma</h3>
                 <p>Efterfølgende vil jeg lave den i Figma, uden at give det oprindelige design, men man så stadig kan visualisere sig hvordan den kommer til at se ud.</p>
             </div>
-
-            <div class="design-billeder">
-                <img src="img/hi-fi-wireframe.png" alt="Hi-fi wireframe Desktop">
-                <img src="img/hi-fi-wireframe2.png" alt="Hi-fi wireframe Mobile">
+            <div class="design-billeder d-flex align-items-center gap-2 gap-md-3">
+                <img src="img/hi-fi-wireframe.png" alt="Hi-fi wireframe Desktop" class="img-fluid">
+                <img src="img/hi-fi-wireframe2.png" alt="Hi-fi wireframe Mobile" class="img-fluid">
             </div>
         </article>
-
-        <article class="design-kort">
+        <article class="design-kort d-flex flex-column flex-md-row align-items-stretch align-items-md-center gap-3 gap-md-4 p-3 p-md-4">
             <div class="design-tekst">
                 <h3>Mock-up til Prototype</h3>
-                <p>Efter alle skitserne vil jeg lave en mock-up, hvor jeg går efter hi-hi wireframene.
-                Hvor jeg vil lave en klikbar prototype i Figma, og lave tests til den, for at se om designet vil give mening for brugerne.
-                Alt det vil jeg gøre inden jeg begynder på at kode selve hjemmesiden.</p>
+                <p>Efter alle skitserne vil jeg lave en mock-up, hvor jeg går efter hi-hi wireframene. Hvor jeg vil lave en klikbar prototype i Figma, og lave tests til den, for at se om designet vil give mening for brugerne. Alt det vil jeg gøre inden jeg begynder på at kode selve hjemmesiden.</p>
             </div>
-
-            <div class="design-billeder">
-                <img src="img/mock-up.png" alt="Mockup på prototype">
+            <div class="design-billeder d-flex align-items-center gap-2 gap-md-3">
+                <img src="img/mock-up.png" alt="Mockup på prototype" class="img-fluid">
             </div>
         </article>
     </div>
-
     <section class="teaserproces">
-
         <h2>Teaserproces</h2>
-
-        <article class="design-kort">
+        <article class="design-kort d-flex flex-column flex-md-row align-items-stretch align-items-md-center gap-3 gap-md-4 p-3 p-md-4">
             <div class="design-tekst">
                 <h3>Udarbejdelse af teaser</h3>
                 <p>I arbejdet med min teaser, har jeg haft fokus på visuel kommunikation, komposition, bevægelse og formidling af et budskab.</p>
             </div>
-
-            <div class="design-billeder">
-                <img src="img/brainstorm.png" alt="Ideer til teaser, Brainstorm">
-                <img src="img/storyboard.png" alt="Håndtegnet storyboard">
+            <div class="design-billeder d-flex align-items-center gap-2 gap-md-3">
+                <img src="img/brainstorm.png" alt="Ideer til teaser, Brainstorm" class="img-fluid">
+                <img src="img/storyboard.png" alt="Håndtegnet storyboard" class="img-fluid">
             </div>
         </article>
-
     </section>
-
 </main>
 
-<footer class="d-flex justify-content-between align-items-center">
-
-    <div class="footer-venstre">
-
-        <a href="index.html">
-            <img src="img/ca-monogram.png"
-                 alt="Cecilie Andreasen"
-                 class="footer-logo">
-        </a>
-
+<footer class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-4">
+    <div class="footer-venstre text-center">
+        <a href="index.html"><img src="img/ca-monogram.png" alt="Cecilie Andreasen" class="footer-logo img-fluid"></a>
         <p>© 2026 Cecilie Andreasen</p>
         <p>Multimediedesigner</p>
-
     </div>
-
-    <div class="footer-kontakt">
-
+    <div class="footer-kontakt text-center text-md-start">
         <p>E-mail: cea007@edu.zealand.dk</p>
         <p>Tlf: +45 51 30 92 66</p>
         <p>LinkedIn: Cecilie Andreasen</p>
-
     </div>
-
 </footer>
-
 </body>
 </html>
