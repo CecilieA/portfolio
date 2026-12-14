@@ -232,7 +232,7 @@ footer p {
 /* PROJEKTBILLEDER */
 
 .projekt-billede {
-    width: 40%;
+    width: 30%;
     height: auto;
     border-radius: 5px;
     flex-shrink: 0;
@@ -253,6 +253,24 @@ footer p {
 .projekt-tekst ul {
     font-size: 16px;
     padding-left: 20px;
+    margin-bottom: 0;
+}
+
+/* REFLEKSIONER */
+
+.refleksion {
+    background-color: #C7B09E;
+    color: #49392E;
+}
+
+.refleksion h4 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.refleksion p {
+    font-size: 16px;
+    line-height: 1.6;
     margin-bottom: 0;
 }
 
@@ -413,6 +431,28 @@ footer p {
 .kontakt-knap:hover {
     background-color: #967762;
     color: #FFFFFF;
+}
+
+/* FAGLIGE KOMPETENCER */
+
+.kompetencer h2 {
+    font-size: 32px;
+}
+
+.kompetence-kort {
+    background-color: #B2947E;
+    color: #49392E;
+}
+
+.kompetence-kort h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.kompetence-kort p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 0;
 }
 
 /* MOBILMENU */
