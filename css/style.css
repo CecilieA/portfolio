@@ -99,7 +99,7 @@ header {
 
 .portfolio-kort-sektion {
     width: 80%;
-    margin: 40px auto;
+    margin: 20px auto;
 }
 
 .portfolio-kort {
@@ -107,14 +107,15 @@ header {
     color: #FFFFFF;
     text-decoration: none;
     border-radius: 5px;
-
-    min-height: 280px;
+    min-height: 180px;
+    padding: 15px;
+    gap: 10px;
 }
 
 .kort-billede {
     width: 100%;
-    max-width: 180px;
-    height: 180px;
+    max-width: 100px;
+    height: 100px;
     object-fit: contain;
 }
 
