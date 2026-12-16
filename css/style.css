@@ -70,8 +70,9 @@ header {
     background-color: #B2947E;
     width: 80%;
     margin: 40px auto;
-
+    padding: 15px 30px;
     border-radius: 5px;
+    gap: 20px;
 
 }
 
@@ -89,6 +90,7 @@ header {
 
 .hero-billede {
     width: 40%;
+    max-width: 220px;
     height: auto;
     border-radius: 5px;
 }
